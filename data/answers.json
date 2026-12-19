@@ -1,7 +1,7 @@
 {
  "about": "Computed by scripts/daily.mjs from forecasts.json, frost.json, stations.json and crops.json. See /about/ for the rules.",
- "date": "2026-12-16",
- "generatedAt": "2026-12-16T20:24:18.085Z",
+ "date": "2026-12-19",
+ "generatedAt": "2026-12-19T16:00:10.230Z",
  "staleAfterHours": 36,
  "summary": {
   "plant": 0,
